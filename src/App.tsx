@@ -3987,8 +3987,7 @@ export default function App() {
                     </button>
                   </div>
                   <div className="text-[10px] text-slate-500 font-mono truncate">
-                    Recorte PC: pmtiles extract <build.pmtiles> {preset.id}.pmtiles{' '}
-                    {preset.bboxCmd}
+                    {`Recorte PC: pmtiles extract <build.pmtiles> ${preset.id}.pmtiles ${preset.bboxCmd}`}
                   </div>
                 </div>
               );
