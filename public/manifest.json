@@ -1,0 +1,25 @@
+{
+  "name": "MotoAtlas 3 • Cockpit Motorsport",
+  "short_name": "MotoAtlas 3",
+  "description": "Cockpit Premium para Motociclistas: Estradas Sinuosas, Radares PT/ES, Heading-Up, Telemetria GPX e Copiloto IA",
+  "id": "https://silvamfn-ops.github.io/motoatlas-3/",
+  "start_url": "https://silvamfn-ops.github.io/motoatlas-3/",
+  "scope": "https://silvamfn-ops.github.io/motoatlas-3/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#020617",
+  "theme_color": "#020617",
+  "icons": [
+    {
+      "src": "https://silvamfn-ops.github.io/motoatlas-3/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "https://silvamfn-ops.github.io/motoatlas-3/logos/motoatlas.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
