@@ -45,7 +45,7 @@ export async function obterClimaAtualOpenMeteo(
       4
     )}&longitude=${lng.toFixed(
       4
-    )}&current=temperature_2m,relative_humidity_2m,weather_code,wind_speed_10m&timezone=auto`;
+    )}¤t=temperature_2m,relative_humidity_2m,weather_code,wind_speed_10m&timezone=auto`;
     const res = await fetch(url);
     if (!res.ok) return null;
     const data = await res.json();
